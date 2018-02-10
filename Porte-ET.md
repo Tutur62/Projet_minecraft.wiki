@@ -1,7 +1,7 @@
 <h1>La Porte Et</h1>
 <ul>
 <h2>En image:</h2>                                                                                                
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/NOT_ANSI.svg"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/AND_ANSI.svg"/>
 <h2>Définition</h2>
 La fonction ET (AND en anglais) est un opérateur logique de l'algèbre de Boole. À deux opérandes, qui peuvent avoir chacun la valeur VRAI ou FAUX, il associe un résultat qui a lui-même la valeur VRAI seulement si les deux opérandes ont la valeur VRAI.
 <h2>Table de Vérité</h2>
