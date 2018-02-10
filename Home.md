@@ -9,3 +9,12 @@
 <li>Exercice Escalier-Rétractable</li>
 <li>Exercice Eau</li>
 </ul>
+<ul>
+<h3>Liste des Leçons</h3>
+<li>Porte Non</li>
+<li>Porte Ou</li>
+<li>Porte Et</li>
+<li>Porte Xor</li>
+<li>Porte Nor</li>
+<li>Porte Nand</li>
+</ul>
