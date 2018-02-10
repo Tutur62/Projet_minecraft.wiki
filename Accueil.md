@@ -11,7 +11,7 @@
 </ul>
 <ul>
 <h3>Liste des Leçons</h3>
-<li href="https://github.com/Tutur62/Projet_minecraft/wiki/Porte-NON">Porte Non</li>
+<li><a href="https://github.com/Tutur62/Projet_minecraft/wiki/Porte-NON"</a>Porte Non</li>
 <li>Porte Ou</li>
 <li>Porte Et</li>
 <li>Porte Xor</li>
