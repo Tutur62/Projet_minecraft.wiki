@@ -7,7 +7,7 @@ La fonction ET (AND en anglais) est un opérateur logique de l'algèbre de Boole
 <h2>Table de Vérité</h2>
 <table>
 <tr><td>Entrée</td><td>Entrée</td><td>Sortie</td></tr>
-<tr><td>0</td><td>0</td><td>1</td></tr>
+<tr><td>0</td><td>0</td><td>0</td></tr>
 <tr><td>0</td><td>1</td><td>0</td></tr>
 <tr><td>1</td><td>0</td><td>0</td></tr>
 <tr><td>1</td><td>1</td><td>1</td></tr>
