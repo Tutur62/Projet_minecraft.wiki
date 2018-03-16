@@ -1,9 +1,9 @@
 <h1>La Porte Xor</h1>
 <ul>
 <h2>En image:</h2>                                                                                                
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/AND_ANSI.svg/100px-AND_ANSI.svg.png"/>
+<img src="http://isn.fil.univ-lille1.fr/activite3/doc/porte-xor.png"/>
 <h2>Définition</h2>
-La fonction ET (AND en anglais) est un opérateur logique de l'algèbre de Boole. À deux opérandes, qui peuvent avoir chacun la valeur VRAI ou FAUX, il associe un résultat qui a lui-même la valeur VRAI seulement si les deux opérandes ont la valeur VRAI.
+La fonction OU exclusif, souvent appelée XOR, est un opérateur logique de l'algèbre de Boole. À deux opérandes, qui peuvent avoir chacun la valeur VRAI ou FAUX, il associe un résultat qui a lui-même la valeur VRAI seulement si les deux opérandes ont des valeurs distinctes.
 <h2>Table de Vérité</h2>
 <table>
 <tr><td>Entrée</td><td>Entrée</td><td>Sortie</td></tr>
