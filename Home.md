@@ -14,7 +14,7 @@
 <li><a href="https://github.com/Tutur62/Projet_minecraft/wiki/Porte-NON"</a>Porte Non</li>
 <li><a href="https://github.com/Tutur62/Projet_minecraft/wiki/Porte-OU"</a>Porte Ou</li>
 <li><a href="https://github.com/Tutur62/Projet_minecraft/wiki/Porte-ET"</a>Porte Et</li>
-<li>Porte Xor</li>
-<li>Porte Nor</li>
-<li>Porte Nand</li>
+<li><a href="https://github.com/Tutur62/Projet_minecraft/wiki/Porte-XOR"</a>Porte Xor</li>
+<li><a href="https://github.com/Tutur62/Projet_minecraft/wiki/Porte-NOR"</a>Porte Nor</li>
+<li><a href="https://github.com/Tutur62/Projet_minecraft/wiki/Porte-NAND"</a>Porte Nand</li>
 </ul>
